@@ -7,4 +7,4 @@ Welcome to the 3DVier wiki!
 
 ## You want to install or update 3DVier? then use this Guide [here](https://github.com/SuperSaiyajinStackZ/3DVier/wiki/How-to-install-or-update-3DVier). (Just press on the blue `here` word and it'll redirect you to the right page.)
 
-## You want to know how to use it? Then take a look [here](https://github.com/SuperSaiyajinStackZ/3DVier/wiki/How-to-use-3DVier). (Just press on the blue `here` word and it'll redirect you to the right page.)
+## You want to know how to use it? then take a look [here](https://github.com/SuperSaiyajinStackZ/3DVier/wiki/How-to-use-3DVier). (Just press on the blue `here` word and it'll redirect you to the right page.)
