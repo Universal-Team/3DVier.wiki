@@ -1,4 +1,4 @@
-3DVier is actually Pretty self-explanatory. But for People who still have issues, here's a small `How to use` page.
+## 3DVier is actually Pretty self-explanatory. But for People who still have issues, here's a small `How to use` page.
 
 ## MainMenu
 ![Main Menu](https://github.com/SuperSaiyajinStackZ/3DVier/blob/master/Screenshots/mainMenu.png)
