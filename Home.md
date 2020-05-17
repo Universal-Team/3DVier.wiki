@@ -1,6 +1,6 @@
 Welcome to the 3DVier wiki!
 
-![Banner](https://github.com/SuperSaiyajinStackZ/3DVier/blob/master/app/banner.png)
+![Banner](https://github.com/SuperSaiyajinStackZ/3DVier/blob/master/app/banner.png) ![Icon](https://github.com/SuperSaiyajinStackZ/3DVier/blob/master/app/icon.png)
 
 ## 3DVier needs a Custom Firmware to function, you can install a CFW by using this guide [here](https://3ds.hacks.guide/). (Just press on the blue `here` word and it'll Redirect you to the right page.)
 
