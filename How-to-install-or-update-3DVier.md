@@ -23,7 +23,7 @@
 
 ### Method 2: Installing / Updating manually.
 
-1.) Get the latest [3DVier](https://github.com/SuperSaiyajinStackZ/3DVier/releases) release from here and download the 3dsx or cia, depending which Version you like. Put the file to your SD Card. (The 3DSX should go to the `3ds` folder, the cia can be in the `cias` folder.) **3DSX is for the Homebrew Launcher, while CIA is for the Home Menu.**
+1.) Get the latest [3DVier](https://github.com/Universal-Team/3DVier/releases) release from here and download the 3dsx or cia, depending which Version you like. Put the file to your SD Card. (The 3DSX should go to the `3ds` folder, the cia can be in the `cias` folder.) **3DSX is for the Homebrew Launcher, while CIA is for the Home Menu.**
 
 2.) Go into FBI, go to `SD` and select the `3DVier.cia` file.
 
